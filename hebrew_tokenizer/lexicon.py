@@ -1,6 +1,5 @@
 #!/usr/bin/env python
 # encoding: utf-8
-from sre_constants import GROUPREF
 from hebrew_tokenizer.groups import Groups
 
 
